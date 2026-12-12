@@ -1,6 +1,6 @@
 # BD&D System Changelog
 
-## [Unreleased]
+## [2.1.1] — 2026-12-12
 
 ### Fixed
 
