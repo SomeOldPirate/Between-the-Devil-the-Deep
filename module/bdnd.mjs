@@ -5,6 +5,7 @@
 
 import BDND, { SYSTEM_ID } from "./config.mjs";
 import { BDNDActor } from "./actor.mjs";
+import { BDNDItem } from "./item.mjs";
 import { registerSocket } from "./socket.mjs";
 
 import { CharacterData, NpcData } from "./data/actor-creature.mjs";
@@ -134,6 +135,7 @@ Hooks.once("init", async function() {
   console.log("BD&D | Initialising System — Between the Devil and the Deep");
 
   CONFIG.Actor.documentClass  = BDNDActor;
+  CONFIG.Item.documentClass   = BDNDItem;
   CONFIG.Combat.documentClass = BDNDCombat;
 
   CONFIG.Actor.dataModels = {
@@ -366,7 +368,10 @@ Hooks.on('renderCombatTracker', (app, html) => {
   _enableCombatTrackerDrag(html);
 });
 
-Hooks.once("ready", () => registerSocket());
+Hooks.once("ready", () => {
+  registerSocket();
+  BDNDItem.refreshDefaultIcons();
+});
 
 /* -------------------------------------------- */
 /*  Auto Taken Out → Clutch Test prompt          */

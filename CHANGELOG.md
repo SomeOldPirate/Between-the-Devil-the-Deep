@@ -1,5 +1,11 @@
 # BD&D System Changelog
 
+## [Unreleased]
+
+### Added
+
+- Item type icons: rope-framed medallions for Item (sea chest), Lore Sheet (treasure map), Weapon (cutlass and flintlock), Armor (breastplate), Condition (stitched heart), Spell / Ritual (voodoo doll), Drive (compass rose) and Cherry (cherries). New items get their type's icon, and items still showing Foundry's default bag are switched over when a GM loads the world. Pictures you chose yourself are left alone.
+
 ## [2.1.1] — 2026-12-12
 
 ### Fixed
