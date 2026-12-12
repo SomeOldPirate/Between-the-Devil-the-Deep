@@ -1,5 +1,11 @@
 # BD&D System Changelog
 
+## [Unreleased]
+
+### Fixed
+
+- Plain dice rolls in chat (`/r`, dice trays, other modules) showed no result: the rule that hides Foundry's dice under BD&D's own roll cards hid every roll. It now applies only to messages with a BD&D card.
+
 ## [2.1.0] — 2026-11-08
 
 ### Fixed

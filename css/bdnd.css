@@ -978,10 +978,9 @@
   box-shadow: 2px 2px 6px rgba(0,0,0,0.3);
 }
 
-/* Suppress Foundry's own dice roll display beneath our custom card */
-.system-bdnd .chat-message .message-content .bdnd-roll ~ .dice-roll,
-.system-bdnd .chat-message .message-content .bdnd-roll ~ .dice-tooltip,
-.system-bdnd .chat-message .dice-roll { display: none !important; }
+/* Suppress Foundry's own dice roll display beneath our custom cards only: plain rolls
+   (/r, a dice tray, other modules) keep their result. */
+.system-bdnd .chat-message:has(.bdnd-roll, .bdnd-spend) :is(.dice-roll, .dice-tooltip) { display: none !important; }
 
 .bdnd-roll h2 {
   margin: 0 0 6px;
